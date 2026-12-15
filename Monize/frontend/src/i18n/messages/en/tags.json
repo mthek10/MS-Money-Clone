@@ -1,0 +1,84 @@
+{
+  "page": {
+    "title": "Tags",
+    "subtitle": "Label your transactions with custom tags",
+    "newButton": "+ New Tag",
+    "summary": {
+      "totalTags": "Total Tags",
+      "tagsWithColour": "Tags with Colour",
+      "tagsWithIcon": "Tags with Icon"
+    },
+    "search": {
+      "placeholder": "Search tags..."
+    },
+    "loading": "Loading tags...",
+    "emptyState": {
+      "title": "No tags yet",
+      "body": "Tags help you label and filter your transactions. Create your first tag to get started.",
+      "createButton": "Create Your First Tag"
+    },
+    "modal": {
+      "newTitle": "New Tag",
+      "editTitle": "Edit Tag"
+    },
+    "totalCount": "{count, plural, one {# tag} other {# tags}}",
+    "delete": {
+      "title": "Delete Tag",
+      "withUsesMessage": "Are you sure you want to delete \"{name}\"? The tag will be removed from: {places}. Nothing else on them changes. This action cannot be undone.",
+      "simpleMessage": "Are you sure you want to delete \"{name}\"? It is not used anywhere. This action cannot be undone.",
+      "unknownMessage": "Could not check where \"{name}\" is used. If you delete it, it is removed from every transaction, split line, scheduled transaction and security that uses it. This action cannot be undone.",
+      "kinds": {
+        "transactions": "{count, plural, one {# transaction} other {# transactions}}",
+        "transactionSplits": "{count, plural, one {# transaction split line} other {# transaction split lines}}",
+        "scheduledTransactions": "{count, plural, one {# scheduled transaction} other {# scheduled transactions}}",
+        "scheduledSplits": "{count, plural, one {# scheduled split line} other {# scheduled split lines}}",
+        "securities": "{count, plural, one {# security} other {# securities}}",
+        "categoryTaxLines": "{count, plural, one {# category tax form line (a line left requiring no tag counts every transaction)} other {# category tax form lines (a line left requiring no tag counts every transaction)}}"
+      }
+    },
+    "toasts": {
+      "created": "Tag created successfully",
+      "updated": "Tag updated successfully",
+      "deleted": "Tag deleted successfully",
+      "loadFailed": "Failed to load tags",
+      "createFailed": "Failed to create tag",
+      "updateFailed": "Failed to update tag",
+      "deleteFailed": "Failed to delete tag"
+    },
+    "eyebrow": "Labels"
+  },
+  "list": {
+    "empty": {
+      "title": "No tags found",
+      "body": "No tags match your current search."
+    },
+    "header": {
+      "name": "Name",
+      "icon": "Icon",
+      "count": "Count",
+      "actions": "Actions"
+    }
+  },
+  "form": {
+    "nameLabel": "Tag Name",
+    "colourLabel": "Colour",
+    "iconLabel": "Icon",
+    "noColour": "No colour",
+    "submitCreate": "Create Tag",
+    "submitUpdate": "Update Tag",
+    "colours": {
+      "red": "Red",
+      "orange": "Orange",
+      "yellow": "Yellow",
+      "green": "Green",
+      "teal": "Teal",
+      "blue": "Blue",
+      "purple": "Purple",
+      "pink": "Pink",
+      "grey": "Grey"
+    }
+  },
+  "validation": {
+    "nameRequired": "Tag name is required"
+  }
+}

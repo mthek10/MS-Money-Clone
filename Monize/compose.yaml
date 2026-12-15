@@ -1,0 +1,64 @@
+name: money2001-local
+services:
+  postgres:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: monize
+      POSTGRES_USER: monize_user
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Missing password}
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U monize_user -d monize"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      target: development
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      NODE_ENV: development
+      PORT: "3000"
+      DATABASE_HOST: postgres
+      DATABASE_PORT: "5432"
+      DATABASE_NAME: monize
+      DATABASE_USER: monize_user
+      DATABASE_PASSWORD: ${POSTGRES_PASSWORD:?Missing password}
+      JWT_SECRET: ${JWT_SECRET:?Missing secret}
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY:?Missing key}
+      PUBLIC_APP_URL: http://localhost:3001
+      CORS_ORIGIN: http://localhost:3001
+      LOCAL_AUTH_ENABLED: "true"
+      REGISTRATION_ENABLED: "true"
+      DISABLE_HTTPS_HEADERS: "true"
+      BACKUP_CONTAINER_DIR: /data/backups
+      ATTACHMENT_CONTAINER_DIR: /data/attachments
+    volumes:
+      - backups:/data/backups
+      - attachments:/data/attachments
+    ports:
+      - "127.0.0.1:3000:3000"
+    command: sh -c "npm run build && node dist/db-init.js && node dist/db-migrate.js && exec node dist/main.js"
+  frontend:
+    build:
+      context: ./frontend
+      target: development
+    depends_on:
+      - backend
+    environment:
+      NODE_ENV: development
+      INTERNAL_API_URL: http://backend:3000
+      PUBLIC_APP_URL: http://localhost:3001
+      DISABLE_HTTPS_HEADERS: "true"
+    ports:
+      - "127.0.0.1:3001:3000"
+    command: npm run dev
+volumes:
+  pgdata: {}
+  backups: {}
+  attachments: {}

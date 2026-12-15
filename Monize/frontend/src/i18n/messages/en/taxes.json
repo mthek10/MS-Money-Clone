@@ -1,0 +1,206 @@
+{
+  "landing": {
+    "title": "Taxes",
+    "subtitle": "Tools for the deductions and taxes that shape your pay",
+    "tools": {
+      "payrollDeductions": {
+        "title": "Payroll Deductions",
+        "description": "Set yearly maximums on deductions such as pension and employment insurance, and let the paycheque stop collecting them once the maximum is reached."
+      },
+      "taxForms": {
+        "title": "Tax forms & lines",
+        "description": "Define the tax forms you report on and their lines, and see how many categories use each. Suggest which categories to include on tax reports."
+      }
+    }
+  },
+  "payroll": {
+    "title": "Payroll Deductions",
+    "subtitle": "Yearly maximums on the deduction lines of your payroll bill",
+    "backToTaxes": "Back to Taxes",
+    "newButton": "+ New Rule",
+    "loading": "Loading payroll deductions...",
+    "emptyState": {
+      "title": "No deduction rules yet",
+      "body": "Pick the scheduled bill that is your paycheque, choose its deduction categories and set a yearly maximum for each. The bill stops collecting a deduction once its maximum is reached and starts again on the reset date.",
+      "createButton": "Create Your First Rule"
+    },
+    "yearToDate": {
+      "show": "Show year-to-date",
+      "hide": "Hide year-to-date",
+      "title": "Paid this period",
+      "help": "What the category has collected in the period that contains today, across every account, in the bill's currency.",
+      "foreignRows": "{count, plural, one {# row} other {# rows}} in another currency not counted"
+    },
+    "previousPeriods": {
+      "show": "Show previous periods",
+      "hide": "Hide previous periods",
+      "title": "Previous Periods",
+      "help": "What each category collected in its past periods, across every account, in the bill's currency. The current period is in the year-to-date table.",
+      "loading": "Loading previous periods...",
+      "empty": "Nothing collected in an earlier period yet.",
+      "loadFailed": "Failed to load previous periods"
+    },
+    "list": {
+      "bill": "Bill",
+      "category": "Category",
+      "yearlyMaximum": "Yearly maximum",
+      "nextMaximum": "From {date}: {amount}",
+      "resetsOn": "Resets on",
+      "perPaycheque": "Per paycheque",
+      "period": "Period",
+      "paid": "Paid",
+      "remaining": "Remaining",
+      "actions": "Actions",
+      "fromLine": "From the bill's line",
+      "entered": "Entered",
+      "expectedMissing": "Expected amount needed",
+      "periodRange": "{start} to {end}"
+    },
+    "modal": {
+      "newTitle": "New Deduction Rule",
+      "editTitle": "Edit Deduction Rule"
+    },
+    "form": {
+      "billLabel": "Payroll scheduled bill",
+      "billPlaceholder": "Select the bill that is your paycheque",
+      "billHelp": "The scheduled deposit whose lines carry the deductions. Only bills that pay in more than they take out are offered, and only their deduction lines can be capped.",
+      "categoryLabel": "Deduction category {index}",
+      "categoryPlaceholder": "Select a deduction line",
+      "yearlyMaximumLabel": "Yearly maximum",
+      "yearlyMaximumHelp": "The most this category collects in one period, in the bill's currency. The line is reduced to what room is left, down to zero.",
+      "yearlyMaximumSuggested": "Estimated from what this category has already collected.",
+      "resetPeriodLabel": "Resets",
+      "resetDateLabel": "Reset date",
+      "resetDateHelp": "The count starts again on this day each year. Usually the first day of the year.",
+      "expectedLabel": "Expected per paycheque",
+      "expectedHelp": "The bill's line for this category is zero, so the forecast needs the amount each paycheque usually deducts.",
+      "expectedFromLine": "The bill's line deducts {amount} per paycheque.",
+      "expectedSuggested": "Suggested from the amount your transactions in this category most often show over the last year.",
+      "thisPeriod": "This period, {start} to {end}",
+      "nextPeriod": "Next period, from {date}",
+      "setNextPeriod": "Set the figures for the next period, from {date}",
+      "nextYearlyMaximumLabel": "Next period's maximum",
+      "nextYearlyMaximumHelp": "The maximum from the next reset on. Leave it empty to keep this period's maximum. This period's room and percentage do not change.",
+      "nextExpectedLabel": "Next period's expected per paycheque",
+      "nextExpectedHelp": "The amount each paycheque deducts from the next reset on. Leave it empty to keep this period's amount.",
+      "sameAsThisPeriod": "Same as this period",
+      "periods": {
+        "YEARLY": "Yearly"
+      },
+      "validation": {
+        "billRequired": "Choose the payroll bill",
+        "categoryRequired": "Choose a category",
+        "yearlyMaximumRequired": "Enter the yearly maximum",
+        "resetDateRequired": "Enter the reset date",
+        "expectedRequired": "Enter the expected amount per paycheque",
+        "categoryDuplicate": "This category is already in the list"
+      },
+      "categoriesLegend": "Deduction categories",
+      "addCategory": "+ Add another category",
+      "removeCategory": "Remove category {index}",
+      "noDeductionLines": "This bill has no deduction lines. Add the deductions as negative split lines on the bill first."
+    },
+    "delete": {
+      "title": "Delete Deduction Rule",
+      "message": "Delete the {category} rule on {bill}? Posted transactions are not changed; the next paycheque posts its full line."
+    },
+    "toasts": {
+      "created": "{count, plural, one {Deduction rule created} other {# deduction rules created}}",
+      "updated": "Deduction rule updated",
+      "deleted": "Deduction rule deleted",
+      "loadFailed": "Failed to load payroll deductions",
+      "createFailed": "Failed to create the deduction rule",
+      "updateFailed": "Failed to update the deduction rule",
+      "deleteFailed": "Failed to delete the deduction rule"
+    }
+  },
+  "forms": {
+    "title": "Tax forms & lines",
+    "subtitle": "The forms you report on and their lines. Categories point at a form and a line.",
+    "backToTaxes": "Back to Taxes",
+    "loading": "Loading tax forms...",
+    "loadFailed": "Failed to load tax forms",
+    "formsHeading": "Forms",
+    "linesHeading": "Lines",
+    "noFormSelected": "Select a form to see its lines.",
+    "noForms": "No tax forms yet. Add one to start.",
+    "noLines": "This form has no lines yet.",
+    "newFormLabel": "New form name",
+    "formNameLabel": "Form name",
+    "addForm": "Add form",
+    "save": "Save",
+    "rename": "Rename",
+    "renameAria": "Rename {name}",
+    "deleteAria": "Delete {name}",
+    "edit": "Edit",
+    "editAria": "Edit line {name}",
+    "delete": "Delete",
+    "close": "Close",
+    "categoryCount": "{count, plural, one {# category} other {# categories}}",
+    "lineCategories": {
+      "heading": "Categories on this line",
+      "toggleAria": "Show the categories on {name} and the tags they require",
+      "formOnly": "On the form, no line",
+      "none": "No category is on this line.",
+      "anyTransaction": "Any transaction",
+      "nameWithCopy": "{name} (copy {copy})",
+      "saved": "Required tags saved for {name}",
+      "saveFailed": "Failed to save the required tags",
+      "gone": "{name} is no longer on this line; the list was refreshed.",
+      "changed": "The tags {name} requires here changed elsewhere; the list was refreshed. Make the change again.",
+      "tooManyTags": "A tax form line can require at most {max} tags; nothing was saved.",
+      "loadFailed": "Failed to load the categories and tags"
+    },
+    "lineNumberLabel": "Line number",
+    "lineNameLabel": "Line name",
+    "addLine": "Add line",
+    "lineCategoriesLabel": "Categories on this line",
+    "lineCategoriesPlaceholder": "Categories (optional)",
+    "categoriesLoadFailed": "Failed to load categories, so categories cannot be assigned to lines here",
+    "categoriesTooManyLines": "Not assigned to the line, because already on the most tax form lines a category can have ({max}): {names}. Remove another line from them first.",
+    "categoriesAssignFailed": "Failed to update {count, plural, one {# category} other {# categories}}: {reason}",
+    "categoriesAssignFailedFallback": "the server did not save the change",
+    "lineNumberPlaceholder": "Number (optional)",
+    "nameRequired": "Name is required",
+    "selectAria": "Show lines of {name}",
+    "toasts": {
+      "formCreated": "Form added",
+      "formRenamed": "Form renamed",
+      "formDeleted": "Form deleted",
+      "formCreateFailed": "Failed to add the form",
+      "formRenameFailed": "Failed to rename the form",
+      "formDeleteFailed": "Failed to delete the form",
+      "lineCreated": "Line added",
+      "lineUpdated": "Line updated",
+      "lineDeleted": "Line deleted",
+      "lineCreateFailed": "Failed to add the line",
+      "lineUpdateFailed": "Failed to update the line",
+      "lineDeleteFailed": "Failed to delete the line"
+    },
+    "deleteForm": {
+      "title": "Delete form \"{name}\"?",
+      "message": "This also deletes its lines.",
+      "inUseMessage": "{count, plural, one {# category uses} other {# categories use}} this form or its lines. Deleting it removes the form and its lines from {count, plural, one {that category} other {those categories}}; they keep their other forms and lines and everything else.",
+      "confirm": "Delete form"
+    },
+    "deleteLine": {
+      "title": "Delete line \"{name}\"?",
+      "message": "The line will be removed from the form.",
+      "inUseMessage": "{count, plural, one {# category uses} other {# categories use}} this line. Deleting it removes the line from {count, plural, one {that category} other {those categories}}; a category whose only place on this form was this line is no longer on the form. They keep their other forms and lines and everything else.",
+      "confirm": "Delete line"
+    },
+    "suggest": {
+      "button": "Suggest tax categories",
+      "title": "Suggest tax categories",
+      "description": "These expense categories look tax related by name and are not on tax reports yet. Tick the ones to include.",
+      "empty": "No further categories look tax related.",
+      "loadFailed": "Failed to load categories",
+      "apply": "Include selected",
+      "applyCount": "Include {count, plural, one {# category} other {# categories}}",
+      "selectRowAria": "Include {name} on tax reports",
+      "applied": "{count, plural, one {# category included} other {# categories included}} on tax reports",
+      "applyFailed": "Failed to include {count, plural, one {# category} other {# categories}}",
+      "loading": "Finding categories..."
+    }
+  }
+}

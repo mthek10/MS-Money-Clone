@@ -1,0 +1,206 @@
+{
+  "landing": {
+    "title": "稅務",
+    "subtitle": "用於影響您薪資的扣款與稅務的工具",
+    "tools": {
+      "payrollDeductions": {
+        "title": "薪資扣款",
+        "description": "為退休金、就業保險等扣款設定年度上限，達到上限後薪資將停止扣除。"
+      },
+      "taxForms": {
+        "title": "稅表與欄位",
+        "description": "定義您申報所用的稅表及其欄位，並查看每個稅表被多少個類別使用。可建議哪些類別納入稅務報表。"
+      }
+    }
+  },
+  "payroll": {
+    "title": "薪資扣款",
+    "subtitle": "薪資帳單扣款項目的年度上限",
+    "backToTaxes": "返回稅務",
+    "newButton": "+ 新增規則",
+    "loading": "正在載入薪資扣款...",
+    "emptyState": {
+      "title": "尚無扣款規則",
+      "body": "選擇作為您薪資的定期交易，選擇其扣款類別，並為每個類別設定年度上限。達到上限後，該交易停止收取該項扣款，並在重設日期重新開始。",
+      "createButton": "建立您的第一條規則"
+    },
+    "yearToDate": {
+      "show": "顯示年初至今",
+      "hide": "隱藏年初至今",
+      "title": "本期已付",
+      "help": "該類別在包含今天的期間內，於所有帳戶中以帳單幣別扣除的金額。",
+      "foreignRows": "其他幣別的 {count, plural, other {# 筆}}未計入"
+    },
+    "previousPeriods": {
+      "show": "顯示先前期間",
+      "hide": "隱藏先前期間",
+      "title": "先前期間",
+      "help": "每個類別在過去各期間於所有帳戶中按交易貨幣扣除的金額。目前期間見本年至今表。",
+      "loading": "正在載入先前期間...",
+      "empty": "先前期間尚未扣除任何金額。",
+      "loadFailed": "無法載入先前期間"
+    },
+    "list": {
+      "bill": "帳單",
+      "category": "類別",
+      "yearlyMaximum": "年度上限",
+      "nextMaximum": "自 {date} 起：{amount}",
+      "resetsOn": "重設日期",
+      "perPaycheque": "每次發薪",
+      "period": "期間",
+      "paid": "已付",
+      "remaining": "剩餘",
+      "actions": "操作",
+      "fromLine": "來自帳單的項目",
+      "entered": "已輸入",
+      "expectedMissing": "需要預期金額",
+      "periodRange": "{start} 至 {end}"
+    },
+    "modal": {
+      "newTitle": "新增扣款規則",
+      "editTitle": "編輯扣款規則"
+    },
+    "form": {
+      "billLabel": "薪資排程帳單",
+      "billPlaceholder": "選擇作為您薪資的帳單",
+      "billHelp": "各行記載扣款的定期存入交易。僅提供存入多於扣除的交易，且只能對其扣款行設定上限。",
+      "categoryLabel": "扣款類別 {index}",
+      "categoryPlaceholder": "選擇扣款行",
+      "yearlyMaximumLabel": "年度上限",
+      "yearlyMaximumHelp": "該類別在一個期間內扣除的最高金額，以帳單幣別計。該項目會減少到剩餘額度，最低為零。",
+      "yearlyMaximumSuggested": "根據此類別已扣除的金額估算。",
+      "resetPeriodLabel": "重設",
+      "resetDateLabel": "重設日期",
+      "resetDateHelp": "每年在這一天重新開始計算。通常是一年的第一天。",
+      "expectedLabel": "每次發薪的預期金額",
+      "expectedHelp": "此交易在該類別的行為零，因此預測需要每次薪資通常扣除的金額。",
+      "expectedFromLine": "帳單的項目每次發薪扣除 {amount}。",
+      "expectedSuggested": "根據過去一年中您在此類別的交易最常出現的金額建議。",
+      "thisPeriod": "本期，{start} 至 {end}",
+      "nextPeriod": "下一期，自 {date} 起",
+      "setNextPeriod": "設定自 {date} 起的下一期金額",
+      "nextYearlyMaximumLabel": "下一期上限",
+      "nextYearlyMaximumHelp": "自下次重設起的上限。留空則沿用本期上限。本期的剩餘額度和百分比不變。",
+      "nextExpectedLabel": "下一期每次發薪的預期金額",
+      "nextExpectedHelp": "自下次重設起每次發薪扣除的金額。留空則沿用本期金額。",
+      "sameAsThisPeriod": "與本期相同",
+      "periods": {
+        "YEARLY": "每年"
+      },
+      "validation": {
+        "billRequired": "請選擇薪資帳單",
+        "categoryRequired": "請選擇類別",
+        "yearlyMaximumRequired": "請輸入年度上限",
+        "resetDateRequired": "請輸入重設日期",
+        "expectedRequired": "請輸入每次發薪的預期金額",
+        "categoryDuplicate": "此類別已在清單中"
+      },
+      "categoriesLegend": "扣款類別",
+      "addCategory": "+ 新增另一個類別",
+      "removeCategory": "移除類別 {index}",
+      "noDeductionLines": "此交易沒有扣款行。請先在交易中將扣款新增為負數拆分行。"
+    },
+    "delete": {
+      "title": "刪除扣款規則",
+      "message": "刪除 {bill} 上的 {category} 規則？已記帳的交易不會改變；下一次發薪將記入完整的項目。"
+    },
+    "toasts": {
+      "created": "{count, plural, other {已建立 # 條扣款規則}}",
+      "updated": "扣款規則已更新",
+      "deleted": "扣款規則已刪除",
+      "loadFailed": "無法載入薪資扣款",
+      "createFailed": "無法建立扣款規則",
+      "updateFailed": "無法更新扣款規則",
+      "deleteFailed": "無法刪除扣款規則"
+    }
+  },
+  "forms": {
+    "title": "稅表與欄位",
+    "subtitle": "您申報所用的稅表及其欄位。類別會指向某個稅表和某個欄位。",
+    "backToTaxes": "返回稅務",
+    "loading": "正在載入稅表...",
+    "loadFailed": "無法載入稅表",
+    "formsHeading": "稅表",
+    "linesHeading": "欄位",
+    "noFormSelected": "選擇一個稅表以檢視其欄位。",
+    "noForms": "尚無稅表。新增一個即可開始。",
+    "noLines": "此稅表尚無欄位。",
+    "newFormLabel": "新稅表名稱",
+    "formNameLabel": "稅表名稱",
+    "addForm": "新增稅表",
+    "save": "儲存",
+    "rename": "重新命名",
+    "renameAria": "重新命名 {name}",
+    "deleteAria": "刪除 {name}",
+    "edit": "編輯",
+    "editAria": "編輯欄位 {name}",
+    "delete": "刪除",
+    "close": "關閉",
+    "categoryCount": "{count, plural, other {# 個類別}}",
+    "lineCategories": {
+      "heading": "此欄位上的類別",
+      "toggleAria": "顯示 {name} 上的類別及其要求的標籤",
+      "formOnly": "在稅表上，無欄位",
+      "none": "此欄位上沒有類別。",
+      "anyTransaction": "任何交易",
+      "nameWithCopy": "{name}（副本 {copy}）",
+      "saved": "已儲存 {name} 要求的標籤",
+      "saveFailed": "無法儲存要求的標籤",
+      "gone": "{name} 已不在此欄位上；清單已重新整理。",
+      "changed": "{name} 在此處要求的標籤已在其他地方變更；清單已重新整理。請重新進行變更。",
+      "tooManyTags": "一個稅表行最多可要求 {max} 個標籤；未儲存任何內容。",
+      "loadFailed": "無法載入類別與標籤"
+    },
+    "lineNumberLabel": "欄位編號",
+    "lineNameLabel": "欄位名稱",
+    "addLine": "新增欄位",
+    "lineCategoriesLabel": "此行的類別",
+    "lineCategoriesPlaceholder": "類別（選填）",
+    "categoriesLoadFailed": "無法載入類別，因此無法在此為行指派類別",
+    "categoriesTooManyLines": "未指派到該行，因為它們已達到一個類別可擁有的稅表行上限（{max}）：{names}。請先從中移除另一行。",
+    "categoriesAssignFailed": "無法更新 {count, plural, other {# 個類別}}：{reason}",
+    "categoriesAssignFailedFallback": "伺服器未儲存變更",
+    "lineNumberPlaceholder": "編號（選填）",
+    "nameRequired": "名稱為必填",
+    "selectAria": "顯示 {name} 的欄位",
+    "toasts": {
+      "formCreated": "稅表已新增",
+      "formRenamed": "稅表已重新命名",
+      "formDeleted": "稅表已刪除",
+      "formCreateFailed": "無法新增稅表",
+      "formRenameFailed": "無法重新命名稅表",
+      "formDeleteFailed": "無法刪除稅表",
+      "lineCreated": "欄位已新增",
+      "lineUpdated": "欄位已更新",
+      "lineDeleted": "欄位已刪除",
+      "lineCreateFailed": "無法新增欄位",
+      "lineUpdateFailed": "無法更新欄位",
+      "lineDeleteFailed": "無法刪除欄位"
+    },
+    "deleteForm": {
+      "title": "刪除稅表「{name}」？",
+      "message": "這也會刪除其所有欄位。",
+      "inUseMessage": "{count, plural, other {# 個類別使用}}此稅表或其欄位。刪除後，這些類別將不再列入此稅表及其欄位；它們的其他稅表、欄位和其餘設定保持不變。",
+      "confirm": "刪除稅表"
+    },
+    "deleteLine": {
+      "title": "刪除欄位「{name}」？",
+      "message": "該欄位將從稅表中移除。",
+      "inUseMessage": "{count, plural, other {# 個類別使用}}此欄位。刪除後，這些類別將不再列入此欄位；僅透過此欄位列入此稅表的類別也將不再列入此稅表。它們的其他稅表、欄位和其餘設定保持不變。",
+      "confirm": "刪除欄位"
+    },
+    "suggest": {
+      "button": "建議稅務類別",
+      "title": "建議稅務類別",
+      "description": "這些支出類別依名稱看來與稅務相關，且尚未納入稅務報表。請勾選要納入的類別。",
+      "empty": "沒有其他類別看來與稅務相關。",
+      "loadFailed": "無法載入類別",
+      "apply": "納入所選",
+      "applyCount": "納入 {count, plural, other {# 個類別}}",
+      "selectRowAria": "將 {name} 納入稅務報表",
+      "applied": "{count, plural, other {已將 # 個類別}}納入稅務報表",
+      "applyFailed": "無法納入 {count, plural, other {# 個類別}}",
+      "loading": "正在尋找類別..."
+    }
+  }
+}

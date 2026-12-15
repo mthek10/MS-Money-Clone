@@ -1,0 +1,115 @@
+{
+  "loading": "Loading currency...",
+  "loadFailed": "Failed to load currency",
+  "notFound": "Currency {code} was not found",
+  "tryAgain": "Try Again",
+  "backToCurrencies": "Back to Currencies",
+  "ratesLoadFailed": "Failed to load exchange rate history",
+  "defaultCurrencyNote": "{code} is your default currency. Every other currency is converted into it, so it has no exchange rate of its own.",
+  "header": {
+    "title": "{code} · {name}",
+    "subtitle": "Symbol {symbol}, {decimals, plural, =0 {no decimal places} one {# decimal place} other {# decimal places}}",
+    "switchCurrency": "Switch currency",
+    "switchPlaceholder": "Find a currency...",
+    "switchNoMatches": "No matching currencies",
+    "defaultBadge": "Default",
+    "cryptoBadge": "Crypto",
+    "inactiveBadge": "Inactive"
+  },
+  "summary": {
+    "transactions": "Transactions",
+    "sinceYear": "Since {year}",
+    "totalIn": "Total in {currency}",
+    "grossNote": "Every amount, ignoring whether it was spent or received",
+    "totalInCurrencyUnknown": "A transaction paid in {currency} has no amount recorded in it",
+    "convertedPartIn": "Converted Part in {currency}",
+    "convertedNote": "Each transaction at its own rate, or the rate on its date",
+    "missingRates": "{count, plural, one {# transaction is} other {# transactions are}} left out: no {pairs} rate for its date. Use Fill gaps in rate history below to fetch it.",
+    "missingRatesElsewhere": "{count, plural, one {# transaction is} other {# transactions are}} left out: no {pairs} rate for its date. Use Fill gaps in rate history on the details page of each currency it names.",
+    "latestRate": "Latest Rate",
+    "rateValue": "1 {code} = {rate} {currency}",
+    "rateAsOf": "{date}, {source}",
+    "noStoredRates": "No stored rates yet"
+  },
+  "storedHistory": {
+    "title": "Stored Rates"
+  },
+  "sources": {
+    "yahooFinance": "Yahoo Finance",
+    "yahooCrypto": "Crypto pairs (Yahoo)",
+    "frankfurter": "Frankfurter (ECB)",
+    "frankfurterV2": "Frankfurter (central banks)",
+    "euroFixed": "Euro fixed rate",
+    "mnyImport": "Money import",
+    "kmyImport": "KMyMoney import",
+    "transaction": "Transaction",
+    "unknown": "Unknown"
+  },
+  "chart": {
+    "title": "Exchange Rate",
+    "direction": "{currency} per 1 {code}",
+    "filename": "{code}-{currency}-exchange-rate",
+    "noData": "No exchange rates in this period",
+    "transactionPoint": "Your transaction at {rate}: {description}",
+    "legend": {
+      "provider": "Rate provider",
+      "transaction": "Your transactions ({count})"
+    },
+    "ranges": {
+      "1m": "1M",
+      "3m": "3M",
+      "ytd": "YTD",
+      "1y": "1Y",
+      "5y": "5Y",
+      "all": "All"
+    }
+  },
+  "period": {
+    "rates": "Rates in Period",
+    "ratesSpan": "{start} to {end}",
+    "noRates": "No rates in this period",
+    "averageSpread": "Average Spread",
+    "spreadNote": "How far your {count, plural, one {# transaction was} other {# transactions were}} from the stored rate for the same date, higher or lower",
+    "spreadNoteUnmeasured": "How far your {measured, plural, one {# transaction was} other {# transactions were}} from the stored rate for the same date. {unmeasured, plural, one {# more has} other {# more have}} no stored {pair} rate within 45 days before the date, the earliest on {date}; Fill gaps in rate history above fetches what the provider holds.",
+    "spreadNoneMeasured": "{count, plural, one {# transaction has} other {# transactions have}} no stored {pair} rate within 45 days before the date to compare with, the earliest on {date}. Fill gaps in rate history above fetches what the provider holds.",
+    "noTransactions": "No transactions with an exchange rate in this period"
+  },
+  "table": {
+    "title": "Rate History",
+    "loading": "Loading exchange rates...",
+    "itemName": "rates",
+    "filterAriaLabel": "Filter by source",
+    "filters": {
+      "all": "All ({count})",
+      "yahoo": "Yahoo ({count})",
+      "frankfurter": "Frankfurter ({count})",
+      "transaction": "Transactions ({count})",
+      "other": "Other ({count})"
+    },
+    "export": "Export CSV",
+    "exportFilename": "{code}-{currency}-exchange-rates",
+    "columns": {
+      "date": "Date",
+      "rate": "{currency} per {code}",
+      "inverseRate": "{code} per {currency}",
+      "source": "Source",
+      "details": "Details"
+    },
+    "unknownRate": "Unknown",
+    "kinds": {
+      "foreignEntry": "Foreign currency payment",
+      "transfer": "Transfer"
+    },
+    "detail": "{kind} in {account}",
+    "detailWithPayee": "{kind} to {payee} in {account}",
+    "empty": {
+      "title": "No exchange rates yet",
+      "filteredTitle": "No rates from this source",
+      "description": "Rates for {code} against {currency} appear here once the rate provider has stored some, or once you record a transaction between the two.",
+      "periodTitle": "No exchange rates in this period"
+    },
+    "totalLabel": "{count, plural, one {# rate} other {# rates}}",
+    "storedTruncated": "Showing the {count} most recent stored rates; older ones are not listed.",
+    "transactionsTruncated": "Showing the rates of your {count} most recent transactions; older ones are not listed."
+  }
+}

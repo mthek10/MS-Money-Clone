@@ -1,0 +1,128 @@
+{
+  "page": {
+    "title": "Bills & Deposits",
+    "subtitle": "Manage your recurring transactions and scheduled payments",
+    "newButton": "+ New Schedule",
+    "summaryActiveBills": "Active Bills",
+    "summaryActiveDeposits": "Active Deposits",
+    "summaryMonthlyNet": "Monthly Net",
+    "summaryAmountUnavailable": "Not available",
+    "summaryNetRatesUnavailable": "Exchange rates are not available right now, so the net cannot be worked out.",
+    "summaryNetMissingRates": "No exchange rate for {currencies} — add one on Currencies",
+    "summaryNetMissingRatesAndUnpriceable": "No exchange rate for {currencies}, and one or more schedules could not be priced.",
+    "summaryNetUnpriceable": "One or more schedules could not be priced",
+    "summaryDueNow": "Due Now",
+    "loadingText": "Loading scheduled transactions...",
+    "chartUnavailable": "Chart temporarily unavailable",
+    "eyebrow": "Recurring"
+  },
+  "viewTabs": {
+    "filterLabel": "Schedule type",
+    "filterAll": "All ({count})",
+    "filterBills": "Bills ({count})",
+    "filterDeposits": "Deposits ({count})",
+    "chipBills": "Bills",
+    "chipDeposits": "Deposits",
+    "clearType": "Show all schedule types"
+  },
+  "form": {
+    "titleNew": "New Scheduled Transaction",
+    "titleEdit": "Edit Scheduled Transaction"
+  },
+  "overrideConfirm": {
+    "title": "Existing Overrides Found",
+    "message": "This scheduled transaction has {count, plural, one {# individual occurrence} other {# individual occurrences}} with custom modifications.",
+    "question": "What would you like to do with these modifications when you update the base template?",
+    "keepButton": "Keep Modifications",
+    "deleteButton": "Delete All Modifications"
+  },
+  "forecast": {
+    "title": "Cash Flow Forecast",
+    "scheduledCount": "{count, plural, one {# scheduled transaction} other {# scheduled transactions}} in forecast",
+    "tooltipTransactions": "Transactions:",
+    "tooltipMore": "+{count} more",
+    "noData": "No data to display",
+    "noAccounts": "No accounts found",
+    "noScheduled": "No scheduled transactions",
+    "noMatchingAccount": "Select an account with scheduled transactions",
+    "noUpcoming": "No upcoming transactions in this period - showing current balance",
+    "summaryStarting": "Starting",
+    "summaryEnding": "Ending",
+    "summaryLowest": "Lowest",
+    "summaryMinBalance": "Min Balance",
+    "allAccounts": "All Accounts",
+    "accountsAriaLabel": "Accounts to forecast",
+    "totalOfAccounts": "Total of Accounts",
+    "legendAriaLabel": "Forecast lines",
+    "tooltipTransactionForAccount": "{name} ({account})",
+    "unavailableMissingRates": "This forecast cannot be shown in {displayCurrency}: no exchange rate is available for {currencies}, and a projected balance builds on every day before it. Add a rate, or pick a single-currency account.",
+    "untitledTransaction": "Transaction",
+    "tooltipEstimated": "(estimated)",
+    "unavailableUnknownEstimates": "This forecast cannot be shown yet: the estimated amount of a bill in it is unknown, and a projected balance builds on every day before it. Enter that occurrence's amount, or turn off Estimate on the bill.",
+    "unknownEstimateItem": "{name}: {reason}",
+    "unavailableUnknownLoanCredits": "This forecast cannot be shown yet: after its next occurrence, how much of a loan payment goes to the loan depends on the loan's balance, which a projected balance cannot work out here. Affected: {names}.",
+    "unavailableCrossCurrencyCredits": "This forecast cannot be shown yet: part of a payment goes to an account in another currency, and the amount that lands there is set when the payment posts, so it cannot be projected in advance. Affected: {names}."
+  },
+  "calendar": {
+    "days": {
+      "sun": "Sun",
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat"
+    },
+    "more": "+{count} more"
+  },
+  "toasts": {
+    "overridesDeleted": "Overrides deleted",
+    "notFound": "Scheduled payment not found",
+    "loadFailed": "Failed to load scheduled transactions",
+    "overridesDeleteFailed": "Failed to delete overrides"
+  },
+  "toolbar": {
+    "showing": "Showing <b>{shown}</b> of <b>{total}</b> bills and deposits",
+    "exportButton": "Export",
+    "exportTitle": "Export bills and deposits to CSV",
+    "exported": "{count, plural, one {Exported # schedule} other {Exported # schedules}}"
+  },
+  "outlook": {
+    "title": "Next fourteen days",
+    "stripLabel": "Scheduled bills and deposits over the next fourteen days: money in above the line, money out below it",
+    "today": "Today",
+    "nextUpOn": "Next up, {date}",
+    "daysLabel": "The next fourteen days, one chip per day"
+  },
+  "payBills": {
+    "title": "Pay bills",
+    "intro": "Click a bill and then click Record to enter that transaction in your Account Register. You can also use this page to record regular deposits, such as paychecks.",
+    "viewLabel": "View:",
+    "viewWithinMonth": "Bills & Deposits Due Within 1 Month",
+    "viewNext": "Next occurrence of each bill and deposit",
+    "date": "Date",
+    "payee": "Payee",
+    "account": "Account",
+    "amount": "Amount",
+    "status": "Status",
+    "deposit": "'<'Deposit'>'",
+    "withdrawal": "'<'Withdrawal'>'",
+    "unknownAccount": "unknown",
+    "accountBalance": "{name} balance:",
+    "todaysDate": "Today's Date",
+    "unknownAmount": "Unknown",
+    "today": "Today: {amount}",
+    "after": "After: {amount}",
+    "afterUnknown": "The amount is not known yet, so the balance after it cannot be worked out.",
+    "afterDifferentCurrency": "The bill and the account use different currencies, so the balance after it cannot be worked out.",
+    "recordDeposit": "Record Deposit...",
+    "enterPayment": "Record Payment...",
+    "editDetails": "Edit Details...",
+    "skip": "Skip Transaction",
+    "newBill": "New...",
+    "done": "Done",
+    "estimatedMark": "~",
+    "estimated": "Estimated",
+    "empty": "No bills or deposits are due in this view."
+  }
+}

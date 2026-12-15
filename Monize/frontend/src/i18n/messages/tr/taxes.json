@@ -1,0 +1,206 @@
+{
+  "landing": {
+    "title": "Vergiler",
+    "subtitle": "Maaşınızı şekillendiren kesintiler ve vergiler için araçlar",
+    "tools": {
+      "payrollDeductions": {
+        "title": "Bordro Kesintileri",
+        "description": "Emeklilik ve işsizlik sigortası gibi kesintiler için yıllık üst sınırlar belirleyin; üst sınıra ulaşıldığında maaş bunları kesmeyi bıraksın."
+      },
+      "taxForms": {
+        "title": "Vergi formları ve satırları",
+        "description": "Beyan verdiğiniz vergi formlarını ve satırlarını tanımlayın, her birini kaç kategorinin kullandığını görün. Vergi raporlarına hangi kategorilerin dahil edileceğini önerin."
+      }
+    }
+  },
+  "payroll": {
+    "title": "Bordro Kesintileri",
+    "subtitle": "Bordro faturanızın kesinti satırları için yıllık üst sınırlar",
+    "backToTaxes": "Vergiler'e Dön",
+    "newButton": "+ Yeni Kural",
+    "loading": "Bordro kesintileri yükleniyor...",
+    "emptyState": {
+      "title": "Henüz kesinti kuralı yok",
+      "body": "Maaşınız olan planlı işlemi seçin, kesinti kategorilerini belirleyin ve her biri için yıllık bir üst sınır girin. İşlem, üst sınıra ulaşılan kesintiyi almayı durdurur ve sıfırlama tarihinde yeniden başlar.",
+      "createButton": "İlk Kuralınızı Oluşturun"
+    },
+    "yearToDate": {
+      "show": "Yıl başından bugüne göster",
+      "hide": "Yıl başından bugüne gizle",
+      "title": "Bu dönemde ödenen",
+      "help": "Kategorinin bugünü içeren dönemde tüm hesaplarda, fatura para biriminde kestiği tutar.",
+      "foreignRows": "Başka para birimindeki {count, plural, one {# satır} other {# satır}} sayılmadı"
+    },
+    "previousPeriods": {
+      "show": "Önceki dönemleri göster",
+      "hide": "Önceki dönemleri gizle",
+      "title": "Önceki Dönemler",
+      "help": "Her kategorinin geçmiş dönemlerinde tüm hesaplarda, işlemin para biriminde kestiği tutar. Mevcut dönem yıl başından bugüne tablosundadır.",
+      "loading": "Önceki dönemler yükleniyor...",
+      "empty": "Önceki bir dönemde henüz hiçbir şey kesilmedi.",
+      "loadFailed": "Önceki dönemler yüklenemedi"
+    },
+    "list": {
+      "bill": "Fatura",
+      "category": "Kategori",
+      "yearlyMaximum": "Yıllık üst sınır",
+      "nextMaximum": "{date} itibarıyla: {amount}",
+      "resetsOn": "Sıfırlanma tarihi",
+      "perPaycheque": "Maaş başına",
+      "period": "Dönem",
+      "paid": "Ödenen",
+      "remaining": "Kalan",
+      "actions": "İşlemler",
+      "fromLine": "Faturanın satırından",
+      "entered": "Girilen",
+      "expectedMissing": "Beklenen tutar gerekli",
+      "periodRange": "{start} - {end}"
+    },
+    "modal": {
+      "newTitle": "Yeni Kesinti Kuralı",
+      "editTitle": "Kesinti Kuralını Düzenle"
+    },
+    "form": {
+      "billLabel": "Planlı bordro faturası",
+      "billPlaceholder": "Maaşınız olan faturayı seçin",
+      "billHelp": "Satırlarında kesintileri taşıyan planlı yatırma işlemi. Yalnızca kestiğinden fazlasını yatıran işlemler sunulur ve yalnızca bunların kesinti satırları sınırlanabilir.",
+      "categoryLabel": "Kesinti kategorisi {index}",
+      "categoryPlaceholder": "Bir kesinti satırı seçin",
+      "yearlyMaximumLabel": "Yıllık üst sınır",
+      "yearlyMaximumHelp": "Bu kategorinin bir dönemde kestiği en yüksek tutar, fatura para biriminde. Satır kalan paya kadar, sıfıra dek azaltılır.",
+      "yearlyMaximumSuggested": "Bu kategorinin şimdiye kadar kestiği tutardan tahmin edildi.",
+      "resetPeriodLabel": "Sıfırlama",
+      "resetDateLabel": "Sıfırlama tarihi",
+      "resetDateHelp": "Sayım her yıl bu gün yeniden başlar. Genellikle yılın ilk günü.",
+      "expectedLabel": "Maaş başına beklenen",
+      "expectedHelp": "İşlemin bu kategorideki satırı sıfır olduğundan tahmin, her maaştan genellikle kesilen tutara ihtiyaç duyar.",
+      "expectedFromLine": "Faturanın satırı maaş başına {amount} keser.",
+      "expectedSuggested": "Son bir yılda bu kategorideki işlemlerinizde en sık görülen tutardan önerildi.",
+      "thisPeriod": "Bu dönem, {start} - {end}",
+      "nextPeriod": "Sonraki dönem, {date} itibarıyla",
+      "setNextPeriod": "{date} itibarıyla sonraki dönemin tutarlarını belirle",
+      "nextYearlyMaximumLabel": "Sonraki dönemin üst sınırı",
+      "nextYearlyMaximumHelp": "Sonraki sıfırlamadan itibaren geçerli üst sınır. Bu dönemin üst sınırını korumak için boş bırakın. Bu dönemin kalan payı ve yüzdesi değişmez.",
+      "nextExpectedLabel": "Sonraki dönemde maaş başına beklenen",
+      "nextExpectedHelp": "Sonraki sıfırlamadan itibaren her maaştan kesilen tutar. Bu dönemin tutarını korumak için boş bırakın.",
+      "sameAsThisPeriod": "Bu dönemle aynı",
+      "periods": {
+        "YEARLY": "Yıllık"
+      },
+      "validation": {
+        "billRequired": "Bordro faturasını seçin",
+        "categoryRequired": "Bir kategori seçin",
+        "yearlyMaximumRequired": "Yıllık üst sınırı girin",
+        "resetDateRequired": "Sıfırlama tarihini girin",
+        "expectedRequired": "Maaş başına beklenen tutarı girin",
+        "categoryDuplicate": "Bu kategori zaten listede"
+      },
+      "categoriesLegend": "Kesinti kategorileri",
+      "addCategory": "+ Başka bir kategori ekle",
+      "removeCategory": "{index}. kategoriyi kaldır",
+      "noDeductionLines": "Bu işlemde kesinti satırı yok. Önce kesintileri işleme negatif bölünmüş satırlar olarak ekleyin."
+    },
+    "delete": {
+      "title": "Kesinti Kuralını Sil",
+      "message": "{bill} üzerindeki {category} kuralı silinsin mi? Kaydedilmiş işlemler değişmez; sonraki maaş satırının tamamını kaydeder."
+    },
+    "toasts": {
+      "created": "{count, plural, one {Kesinti kuralı oluşturuldu} other {# kesinti kuralı oluşturuldu}}",
+      "updated": "Kesinti kuralı güncellendi",
+      "deleted": "Kesinti kuralı silindi",
+      "loadFailed": "Bordro kesintileri yüklenemedi",
+      "createFailed": "Kesinti kuralı oluşturulamadı",
+      "updateFailed": "Kesinti kuralı güncellenemedi",
+      "deleteFailed": "Kesinti kuralı silinemedi"
+    }
+  },
+  "forms": {
+    "title": "Vergi formları ve satırları",
+    "subtitle": "Beyan verdiğiniz formlar ve satırları. Kategoriler bir forma ve satıra bağlanır.",
+    "backToTaxes": "Vergiler'e Dön",
+    "loading": "Vergi formları yükleniyor...",
+    "loadFailed": "Vergi formları yüklenemedi",
+    "formsHeading": "Formlar",
+    "linesHeading": "Satırlar",
+    "noFormSelected": "Satırlarını görmek için bir form seçin.",
+    "noForms": "Henüz vergi formu yok. Başlamak için bir tane ekleyin.",
+    "noLines": "Bu formda henüz satır yok.",
+    "newFormLabel": "Yeni form adı",
+    "formNameLabel": "Form adı",
+    "addForm": "Form ekle",
+    "save": "Kaydet",
+    "rename": "Yeniden adlandır",
+    "renameAria": "{name} öğesini yeniden adlandır",
+    "deleteAria": "{name} öğesini sil",
+    "edit": "Düzenle",
+    "editAria": "{name} satırını düzenle",
+    "delete": "Sil",
+    "close": "Kapat",
+    "categoryCount": "{count, plural, one {# kategori} other {# kategori}}",
+    "lineCategories": {
+      "heading": "Bu satırdaki kategoriler",
+      "toggleAria": "{name} satırındaki kategorileri ve gerektirdikleri etiketleri göster",
+      "formOnly": "Formda, satırsız",
+      "none": "Bu satırda kategori yok.",
+      "anyTransaction": "Herhangi bir işlem",
+      "nameWithCopy": "{name} (kopya {copy})",
+      "saved": "{name} için gerekli etiketler kaydedildi",
+      "saveFailed": "Gerekli etiketler kaydedilemedi",
+      "gone": "{name} artık bu satırda değil; liste yenilendi.",
+      "changed": "{name} kategorisinin burada gerektirdiği etiketler başka bir yerde değişti; liste yenilendi. Değişikliği yeniden yapın.",
+      "tooManyTags": "Bir vergi formu satırı en fazla {max} etiket gerektirebilir; hiçbir şey kaydedilmedi.",
+      "loadFailed": "Kategoriler ve etiketler yüklenemedi"
+    },
+    "lineNumberLabel": "Satır numarası",
+    "lineNameLabel": "Satır adı",
+    "addLine": "Satır ekle",
+    "lineCategoriesLabel": "Bu satırdaki kategoriler",
+    "lineCategoriesPlaceholder": "Kategoriler (isteğe bağlı)",
+    "categoriesLoadFailed": "Kategoriler yüklenemedi, bu nedenle burada satırlara kategori atanamaz",
+    "categoriesTooManyLines": "Satıra atanmadı, çünkü bir kategorinin sahip olabileceği en fazla vergi formu satırına ({max}) zaten ulaştılar: {names}. Önce bunlardan başka bir satırı kaldırın.",
+    "categoriesAssignFailed": "{count, plural, one {# kategori} other {# kategori}} güncellenemedi: {reason}",
+    "categoriesAssignFailedFallback": "sunucu değişikliği kaydetmedi",
+    "lineNumberPlaceholder": "Numara (isteğe bağlı)",
+    "nameRequired": "Ad gerekli",
+    "selectAria": "{name} formunun satırlarını göster",
+    "toasts": {
+      "formCreated": "Form eklendi",
+      "formRenamed": "Form yeniden adlandırıldı",
+      "formDeleted": "Form silindi",
+      "formCreateFailed": "Form eklenemedi",
+      "formRenameFailed": "Form yeniden adlandırılamadı",
+      "formDeleteFailed": "Form silinemedi",
+      "lineCreated": "Satır eklendi",
+      "lineUpdated": "Satır güncellendi",
+      "lineDeleted": "Satır silindi",
+      "lineCreateFailed": "Satır eklenemedi",
+      "lineUpdateFailed": "Satır güncellenemedi",
+      "lineDeleteFailed": "Satır silinemedi"
+    },
+    "deleteForm": {
+      "title": "\"{name}\" formu silinsin mi?",
+      "message": "Satırları da silinir.",
+      "inUseMessage": "{count, plural, one {# kategori} other {# kategori}} bu formu veya satırlarını kullanıyor. Silmek formu ve satırlarını {count, plural, other {bu kategorilerden}} kaldırır; diğer formları, satırları ve geri kalan her şey korunur.",
+      "confirm": "Formu sil"
+    },
+    "deleteLine": {
+      "title": "\"{name}\" satırı silinsin mi?",
+      "message": "Satır formdan kaldırılır.",
+      "inUseMessage": "{count, plural, one {# kategori} other {# kategori}} bu satırı kullanıyor. Silmek bu satırı {count, plural, other {bu kategorilerden}} kaldırır; bu formda yalnızca bu satırla yer alan bir kategori artık formda olmaz. Diğer formları, satırları ve geri kalan her şey korunur.",
+      "confirm": "Satırı sil"
+    },
+    "suggest": {
+      "button": "Vergi kategorileri öner",
+      "title": "Vergi kategorileri öner",
+      "description": "Bu gider kategorileri adlarına göre vergiyle ilgili görünüyor ve henüz vergi raporlarında yok. Dahil edilecekleri işaretleyin.",
+      "empty": "Vergiyle ilgili görünen başka kategori yok.",
+      "loadFailed": "Kategoriler yüklenemedi",
+      "apply": "Seçilenleri dahil et",
+      "applyCount": "{count, plural, one {# kategoriyi} other {# kategoriyi}} dahil et",
+      "selectRowAria": "{name} kategorisini vergi raporlarına dahil et",
+      "applied": "{count, plural, one {# kategori} other {# kategori}} vergi raporlarına dahil edildi",
+      "applyFailed": "{count, plural, one {# kategori} other {# kategori}} dahil edilemedi",
+      "loading": "Kategoriler bulunuyor..."
+    }
+  }
+}

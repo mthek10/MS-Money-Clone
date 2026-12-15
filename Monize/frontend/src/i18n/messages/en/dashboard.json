@@ -1,0 +1,747 @@
+{
+  "page": {
+    "greeting": {
+      "morning": "Good morning",
+      "morningWithName": "Good morning, {name}",
+      "afternoon": "Good afternoon",
+      "afternoonWithName": "Good afternoon, {name}",
+      "evening": "Good evening",
+      "eveningWithName": "Good evening, {name}"
+    }
+  },
+  "hero": {
+    "label": "Net worth summary",
+    "netWorth": "Net worth",
+    "changeThisMonth": "<dir>{direction, select, up {Up} other {Down}}</dir> {amount} this month",
+    "changeThisMonthWithPercent": "<dir>{direction, select, up {Up} other {Down}}</dir> {amount} · {percent} this month",
+    "assets": "<strong><value></value></strong> assets",
+    "liabilities": "<strong><value></value></strong> liabilities",
+    "invested": "<strong><value></value></strong> invested",
+    "investedUnpriced": "No current price for {symbols}, so the holdings they represent are not included. Refresh prices on the Investments page, or add one on the security's price history.",
+    "portfolioLabel": "Portfolio summary",
+    "portfolioValueFor": "Portfolio value <names>({accounts})</names>",
+    "portfolioEmpty": "No investment accounts yet. Add one to see your portfolio here.",
+    "portfolioLoadFailed": "Couldn't load your portfolio. Reload the dashboard to try again.",
+    "portfolioChangeFailed": "Couldn't load the change over this period. Reload the dashboard to try again.",
+    "changeOverWindow": "<dir>{direction, select, up {Up} other {Down}}</dir> {amount} · {window}",
+    "holdings": "<strong><value></value></strong> holdings",
+    "cash": "<strong><value></value></strong> cash",
+    "metricLine": "<strong><value></value></strong> {metric}",
+    "metricNames": {
+      "simpleReturn": "simple return",
+      "twr": "TWR",
+      "mwr": "MWR",
+      "cagr": "CAGR"
+    },
+    "showSet": "Show {name}",
+    "cycleControls": "Choose what the hero shows",
+    "cagrUnavailable": "CAGR needs at least a year of investment history in these accounts, with more paid in than taken out.",
+    "intradayUnavailable": "Some of these holdings have no intraday prices, so a one-day chart can't be drawn. Choose a longer timeframe in Customize.",
+    "assetsLabel": "Assets",
+    "liabilitiesLabel": "Liabilities",
+    "investedLabel": "Invested",
+    "holdingsLabel": "Holdings",
+    "cashLabel": "Cash",
+    "high": "High {value}",
+    "low": "Low {value}",
+    "historyLabel": "Net worth by month: {high} at its highest, {low} at its lowest, {latest} now",
+    "nextUp": {
+      "heading": "{when, select, overdue {Overdue} today {Next up, today} tomorrow {Next up, tomorrow} other {Next up, {date}}}",
+      "meta": "{manual, select, true {Paid by hand} other {Posts automatically}}",
+      "metaWithPayee": "{payee} · {manual, select, true {paid by hand} other {posts automatically}}",
+      "record": "{kind, select, deposit {Record deposit} transfer {Record transfer} reminder {Record it} other {Record payment}}"
+    }
+  },
+  "trivia": {
+    "title": "Trivia",
+    "position": "{index} of {total}",
+    "previous": "Previous fact",
+    "next": "Next fact",
+    "empty": "Facts appear here once there is enough history to talk about: two months of net worth, priced investments, a few months of spending and income, or warranties you track. The list is rebuilt each morning.",
+    "off": "AI trivia is turned off. Turn it on in <link>AI Settings</link>.",
+    "topics": {
+      "netWorth": "Net worth",
+      "investments": "Investments",
+      "spending": "Spending",
+      "income": "Income",
+      "activity": "Your records",
+      "warranties": "Warranties"
+    },
+    "aiGenerated": "Written by AI from your figures",
+    "units": {
+      "days": "{count, plural, one {{value} day} other {{value} days}}",
+      "years": "{count, plural, one {{value} year} other {{value} years}}"
+    },
+    "facts": {
+      "netWorthSinceStart": "Your net worth was {startAmount} in {startMonth}. It has gained {startGain} since then, for a growth multiple of {startMultiple}.",
+      "netWorthBiggestJump": "{jumpMonth} was your biggest single-month jump. Net worth rose by {jumpAmount}, from {jumpFrom} in {jumpPreviousMonth} to {jumpTo}.",
+      "netWorthHighPoint": "Your high point was {peakAmount} in {peakMonth}. You're {peakBelow} below that now.",
+      "netWorthAtHighPoint": "You're at your high point: net worth has never been above {currentHigh}.",
+      "netWorthBiggestDip": "Your biggest dip took net worth from {dipFromAmount} in {dipFromMonth} to {dipToAmount} in {dipToMonth}, a fall of {dipPercent}.",
+      "netWorthBiggestDipRecovered": "Your biggest dip took net worth from {dipFromAmount} in {dipFromMonth} to {dipToAmount} in {dipToMonth}. You had recovered by {dipRecoveredMonth}.",
+      "netWorthLargestAsset": "{assetName} is worth {assetValue}, or {assetPercent} of your assets.",
+      "investmentsShareOfAssets": "Your investments are worth {investmentsValue}, which is {investmentsPercent} of your assets.",
+      "investmentsGain": "Your investments have gained {gainAmount} ({gainPercent}) over their {gainCostBasis} cost basis.",
+      "investmentsLoss": "Your investments are down {gainAmount} ({gainPercent}) from their {gainCostBasis} cost basis.",
+      "investmentsCagr": "Your investments' annualized return is about {cagrPercent} (CAGR).",
+      "investmentsBiggestHolding": "Your biggest holding is {holdingSymbol} at about {holdingPercent} of the portfolio ({holdingValue} in {holdingAccounts}).",
+      "investmentsBestPerformer": "Your best performer is {bestSymbol}, up {bestPercent}. It cost {bestCost} and is now worth {bestValue}.",
+      "investmentsForeignAccount": "Your {foreignName} account is held in {foreignCurrency}. Its {foreignBalance} of holdings equals {foreignConverted} at a rate of about {foreignRate}.",
+      "investmentsLargestAccount": "Your largest investment account is {largestName} at {largestValue}.",
+      "spendingTopCategory": "Over the last twelve months, {topCategoryName} took the most of your spending: {topCategoryAmount}, or {topCategoryPercent} of it.",
+      "spendingTopPayee": "Over the last twelve months, you spent the most with {topPayeeName}: {topPayeeAmount}.",
+      "spendingBiggestMonth": "{biggestSpendMonth} was your biggest spending month of the last twelve, at {biggestSpendAmount}.",
+      "incomeKeptShare": "Over the last twelve months you kept {keptAmount} of what came in, which is {keptPercent} of your income.",
+      "incomeSurplusMonths": "Months of the last {windowMonths} in which more came in than went out: {surplusMonths}.",
+      "incomeTopSource": "{topSourceName} brought in {topSourcePercent} of your income over the last twelve months.",
+      "activityTransactions": "Transactions in your registers: {transactionCount}, going back to {firstTransactionMonth}.",
+      "activityPayees": "Payees you keep in Monize: {payeeCount}. Categories: {categoryCount}.",
+      "activityScheduled": "Scheduled transactions Monize is tracking for you: {scheduledCount}.",
+      "warrantiesCovered": "Warranties you track that are still in cover: {warrantyCount}.",
+      "warrantiesNextExpiry": "The next warranty to run out is {nextWarrantyName}, in {nextWarrantyMonth}.",
+      "spendingMonthToDateLess": "Through {mtdThrough}, you have spent {mtdSpent} this month, {mtdDifference} less than by the same day last month ({mtdPreviousSpent}).",
+      "spendingMonthToDateMore": "Through {mtdThrough}, you have spent {mtdSpent} this month, {mtdDifference} more than by the same day last month ({mtdPreviousSpent}).",
+      "spendingLastDay": "On {lastDayDate}, you spent {lastDaySpent}.",
+      "spendingLastSevenDays": "In the seven days from {weekFrom}, you spent {weekSpent}.",
+      "spendingBiggestRecentPurchase": "Your biggest purchase of the last seven days was {recentPurchaseAmount} with {recentPurchasePayee} on {recentPurchaseDay}.",
+      "spendingNoSpendStreak": "No spending recorded for {noSpendDays}, since {lastSpendDay}.",
+      "spendingDaysSincePayee": "It has been {sincePayeeDays} since you last spent with {sincePayeeName}, on {sincePayeeDay}.",
+      "activityBillsDueThisWeek": "Bills due in the next seven days: {billsDueCount}, coming to {billsDueTotal}.",
+      "activityNextBill": "Your next bill is {nextBillName}, for {nextBillAmount}, due {nextBillDate}.",
+      "spendingBudgetPace": "{budgetName} — Net spending: {budgetSpent} ({budgetUsedPercent}). Budget: {budgetTotal}. {budgetMonthPercent} of the month has elapsed.",
+      "investmentsTopMoverUp": "Your top mover on {moverSession} was {moverSymbol}, up {moverPercent}, which added {moverValueChange} to your position.",
+      "investmentsTopMoverDown": "Your top mover on {moverSession} was {moverSymbol}, down {moverPercent}, which took {moverValueChange} off your position.",
+      "activityAnniversary": "This week marks {anniversaryYears} since your first transaction in Monize, on {anniversaryFirstDate}.",
+      "activityAccountAnniversary": "Your {anniversaryAccountName} account turns {anniversaryAccountYears} in Monize this week: its first transaction was on {anniversaryAccountSince}.",
+      "netWorthMilestone": "In {milestoneMonth}, your net worth passed {milestoneAmount}.",
+      "activityTransactionMilestone": "In the last 30 days you recorded transaction number {transactionMilestone}.",
+      "warrantiesExpiresSoon": "Your {expiringWarrantyName} warranty runs out in {expiringWarrantyDays}, on {expiringWarrantyDate}.",
+      "spendingYearAgoMonth": "A year ago, in {yearAgoMonth}, you spent {yearAgoSpent}, and {yearAgoTopCategoryName} took the most of it.",
+      "netWorthYearAgoUp": "A year ago, in {yearAgoNetWorthMonth}, your net worth was {yearAgoNetWorth}. It is {yearAgoNetWorthChange} higher now.",
+      "netWorthYearAgoDown": "A year ago, in {yearAgoNetWorthMonth}, your net worth was {yearAgoNetWorth}. It is {yearAgoNetWorthChange} lower now.",
+      "spendingTopCategoryWindow": "{window, select, d30 {Over the last 30 days} d90 {Over the last 90 days} ytd {So far this year} m12 {Over the last twelve months} all {Since your records began} other {Over this period}}, {topCategoryName} took the most of your spending: {topCategoryAmount}, or {topCategoryPercent} of it.",
+      "spendingTopPayeeWindow": "{window, select, d30 {Over the last 30 days} d90 {Over the last 90 days} ytd {So far this year} m12 {Over the last twelve months} all {Since your records began} other {Over this period}}, you spent the most with {topPayeeName}: {topPayeeAmount}.",
+      "incomeTopSourceWindow": "{window, select, d30 {Over the last 30 days} d90 {Over the last 90 days} ytd {So far this year} m12 {Over the last twelve months} all {Since your records began} other {Over this period}}, {topSourceName} brought in {topSourcePercent} of your income.",
+      "spendingRankedCategory": "{window, select, d30 {Over the last 30 days} d90 {Over the last 90 days} ytd {So far this year} m12 {Over the last twelve months} all {Since your records began} other {Over this period}}, {rankedCategoryName} was number {rankedCategoryRank} among your spending categories, at {rankedCategoryAmount} ({rankedCategoryPercent} of the total).",
+      "spendingRankedPayee": "{window, select, d30 {Over the last 30 days} d90 {Over the last 90 days} ytd {So far this year} m12 {Over the last twelve months} all {Since your records began} other {Over this period}}, {rankedPayeeName} was number {rankedPayeeRank} among the payees you spent the most with, at {rankedPayeeAmount}.",
+      "incomeRankedSource": "{window, select, d30 {Over the last 30 days} d90 {Over the last 90 days} ytd {So far this year} m12 {Over the last twelve months} all {Since your records began} other {Over this period}}, {rankedSourceName} was number {rankedSourceRank} among your sources of income, bringing in {rankedSourcePercent} of it.",
+      "spendingPayeeInCategoryMonths": "Over the last twelve months you spent {equivPayeeAmount} with {equivPayeeName}. Months of your average spending on {equivCategoryName}: about {equivCategoryMonths}.",
+      "spendingDailyAverage": "Over the last twelve months your spending averaged about {dailyAverageSpent} a day.",
+      "incomeKeptCoversDays": "The {keptCoversAmount} you kept over the last twelve months would cover about {keptCoversDays} of your spending.",
+      "investmentsGainInMonthsOfSpending": "Your investments' {gainCoversAmount} gain, in months of your average spending: about {gainCoversMonths}."
+    },
+    "variants": {
+      "netWorthSinceStart": {
+        "b": "Since {startMonth}, your net worth has grown by {startGain}, from {startAmount}. Growth multiple: {startMultiple}.",
+        "c": "Net worth against {startAmount} in {startMonth}: a gain of {startGain}, and a growth multiple of {startMultiple}."
+      },
+      "netWorthBiggestJump": {
+        "b": "Net worth went from {jumpFrom} in {jumpPreviousMonth} to {jumpTo} in {jumpMonth}, a rise of {jumpAmount} and your biggest single-month jump.",
+        "c": "Your biggest single-month jump, {jumpAmount}, came in {jumpMonth}, when net worth climbed from {jumpFrom} in {jumpPreviousMonth} to {jumpTo}."
+      },
+      "netWorthHighPoint": {
+        "b": "Net worth peaked at {peakAmount} in {peakMonth}, and today it sits {peakBelow} below that.",
+        "c": "You are {peakBelow} under your high point of {peakAmount}, set in {peakMonth}."
+      },
+      "netWorthAtHighPoint": {
+        "b": "Net worth has never been higher than {currentHigh}, and that is where you are now.",
+        "c": "{currentHigh} is your net worth today, and it is also your high point."
+      },
+      "netWorthBiggestDip": {
+        "b": "Net worth fell {dipPercent} in your biggest dip, from {dipFromAmount} in {dipFromMonth} down to {dipToAmount} in {dipToMonth}.",
+        "c": "From {dipFromMonth} to {dipToMonth}, net worth dropped from {dipFromAmount} to {dipToAmount}, a fall of {dipPercent} and your biggest dip."
+      },
+      "netWorthBiggestDipRecovered": {
+        "b": "Net worth had recovered by {dipRecoveredMonth} from its biggest dip, which ran from {dipFromAmount} in {dipFromMonth} to {dipToAmount} in {dipToMonth}.",
+        "c": "In {dipFromMonth} net worth stood at {dipFromAmount}, and by {dipToMonth} it was {dipToAmount}, its biggest dip. It had recovered by {dipRecoveredMonth}."
+      },
+      "netWorthLargestAsset": {
+        "b": "Worth {assetValue}, {assetName} accounts for {assetPercent} of your assets.",
+        "c": "{assetName} makes up {assetPercent} of your assets, and it is worth {assetValue}."
+      },
+      "investmentsShareOfAssets": {
+        "b": "{investmentsPercent} of your assets are in investments, worth {investmentsValue} in all.",
+        "c": "Investments make up {investmentsPercent} of your assets, at a value of {investmentsValue}."
+      },
+      "investmentsGain": {
+        "b": "Against a cost basis of {gainCostBasis}, your investments are up {gainAmount}, or {gainPercent}.",
+        "c": "Your investments are {gainPercent} above their {gainCostBasis} cost basis, a gain of {gainAmount}."
+      },
+      "investmentsLoss": {
+        "b": "Against a cost basis of {gainCostBasis}, your investments are down {gainAmount}, or {gainPercent}.",
+        "c": "Your investments are {gainPercent} below their {gainCostBasis} cost basis, a loss of {gainAmount}."
+      },
+      "investmentsCagr": {
+        "b": "Measured as CAGR, your investments have returned about {cagrPercent} a year.",
+        "c": "Roughly {cagrPercent}: that is the annualized return (CAGR) on your investments."
+      },
+      "investmentsBiggestHolding": {
+        "b": "{holdingSymbol} is your biggest holding, worth {holdingValue} in {holdingAccounts} and about {holdingPercent} of the portfolio.",
+        "c": "About {holdingPercent} of your portfolio, or {holdingValue} in {holdingAccounts}, is in {holdingSymbol}, your biggest holding."
+      },
+      "investmentsBestPerformer": {
+        "b": "{bestSymbol} is your best performer, up {bestPercent}: it cost {bestCost} and is now worth {bestValue}.",
+        "c": "Up {bestPercent}, {bestSymbol} leads your holdings. It went from a cost of {bestCost} to a value of {bestValue}."
+      },
+      "investmentsForeignAccount": {
+        "b": "Your {foreignName} account holds {foreignBalance} in {foreignCurrency}, which comes to {foreignConverted} at a rate of about {foreignRate}.",
+        "c": "At a rate of about {foreignRate}, the {foreignBalance} of holdings in your {foreignName} account ({foreignCurrency}) equals {foreignConverted}."
+      },
+      "investmentsLargestAccount": {
+        "b": "{largestName} is your largest investment account, valued at {largestValue}.",
+        "c": "Of your investment accounts, {largestName} is the largest, at {largestValue}."
+      },
+      "spendingTopCategory": {
+        "b": "{topCategoryName} was your top category over the last twelve months, taking {topCategoryPercent} of your spending, or {topCategoryAmount}.",
+        "c": "The category you spent the most on over the last twelve months was {topCategoryName}: {topCategoryAmount}, or {topCategoryPercent} of it."
+      },
+      "spendingTopPayee": {
+        "b": "{topPayeeName} got more of your money than any other payee over the last twelve months: {topPayeeAmount}.",
+        "c": "Your biggest payee over the last twelve months was {topPayeeName}, with {topPayeeAmount} spent."
+      },
+      "spendingBiggestMonth": {
+        "b": "Your spending peaked in {biggestSpendMonth} at {biggestSpendAmount}, the biggest month of the last twelve.",
+        "c": "Of the last twelve months, {biggestSpendMonth} saw the most spending, at {biggestSpendAmount}."
+      },
+      "incomeKeptShare": {
+        "b": "{keptPercent} of your income over the last twelve months was kept, which is {keptAmount}.",
+        "c": "Of everything that came in over the last twelve months, you kept {keptAmount}, or {keptPercent}."
+      },
+      "incomeSurplusMonths": {
+        "b": "{surplusMonths} of the last {windowMonths} months brought in more than went out.",
+        "c": "In {surplusMonths} of the last {windowMonths} months, you took in more than you spent."
+      },
+      "incomeTopSource": {
+        "b": "Over the last twelve months, {topSourcePercent} of your income came from {topSourceName}.",
+        "c": "Your income over the last twelve months came {topSourcePercent} from {topSourceName}."
+      },
+      "activityTransactions": {
+        "b": "From {firstTransactionMonth} on, your registers hold this many transactions: {transactionCount}.",
+        "c": "Since {firstTransactionMonth}, you have recorded this many transactions: {transactionCount}."
+      },
+      "activityPayees": {
+        "b": "In Monize you keep these counts: payees {payeeCount}, categories {categoryCount}.",
+        "c": "Monize holds your payees ({payeeCount}) and your categories ({categoryCount})."
+      },
+      "activityScheduled": {
+        "b": "Monize tracks your scheduled transactions, {scheduledCount} in all.",
+        "c": "Set up in Monize and scheduled for you: {scheduledCount}."
+      },
+      "warrantiesCovered": {
+        "b": "Still in cover, among the warranties you track: {warrantyCount}.",
+        "c": "Of your tracked warranties, those that have not yet run out: {warrantyCount}."
+      },
+      "warrantiesNextExpiry": {
+        "b": "In {nextWarrantyMonth}, your {nextWarrantyName} warranty is the next to run out.",
+        "c": "Next to expire among your warranties: {nextWarrantyName}, in {nextWarrantyMonth}."
+      },
+      "spendingMonthToDateLess": {
+        "b": "You have spent {mtdSpent} this month through {mtdThrough}, which is {mtdDifference} less than the {mtdPreviousSpent} spent by the same day last month.",
+        "c": "By the same day last month you had spent {mtdPreviousSpent}. Through {mtdThrough} this month, it is {mtdSpent}, or {mtdDifference} less."
+      },
+      "spendingMonthToDateMore": {
+        "b": "You have spent {mtdSpent} this month through {mtdThrough}, which is {mtdDifference} more than the {mtdPreviousSpent} spent by the same day last month.",
+        "c": "By the same day last month you had spent {mtdPreviousSpent}. Through {mtdThrough} this month, it is {mtdSpent}, or {mtdDifference} more."
+      },
+      "spendingLastDay": {
+        "b": "Your spending on {lastDayDate} came to {lastDaySpent}.",
+        "c": "{lastDaySpent} went out on {lastDayDate}."
+      },
+      "spendingLastSevenDays": {
+        "b": "Your spending over the seven days starting {weekFrom} came to {weekSpent}.",
+        "c": "{weekSpent} is what you spent in the seven days from {weekFrom}."
+      },
+      "spendingBiggestRecentPurchase": {
+        "b": "On {recentPurchaseDay}, you spent {recentPurchaseAmount} with {recentPurchasePayee}, your biggest purchase of the last seven days.",
+        "c": "{recentPurchasePayee} took {recentPurchaseAmount} on {recentPurchaseDay}, the biggest purchase you made in the last seven days."
+      },
+      "spendingNoSpendStreak": {
+        "b": "{noSpendDays} without recorded spending: your last was on {lastSpendDay}.",
+        "c": "Since {lastSpendDay}, there has been no spending recorded for {noSpendDays}."
+      },
+      "spendingDaysSincePayee": {
+        "b": "You last spent with {sincePayeeName} on {sincePayeeDay}, which was {sincePayeeDays} ago.",
+        "c": "Your last spending with {sincePayeeName} was on {sincePayeeDay}, {sincePayeeDays} ago."
+      },
+      "activityBillsDueThisWeek": {
+        "b": "Due in the next seven days, as a count of bills: {billsDueCount}, adding up to {billsDueTotal}.",
+        "c": "Bills falling due over the next seven days: {billsDueCount}, for {billsDueTotal} in all."
+      },
+      "activityNextBill": {
+        "b": "{nextBillName} is your next bill: {nextBillAmount}, due {nextBillDate}.",
+        "c": "Due {nextBillDate}, your next bill is {nextBillName} for {nextBillAmount}."
+      },
+      "spendingBudgetPace": {
+        "b": "{budgetName} — Budget: {budgetTotal}. Net spending: {budgetSpent} ({budgetUsedPercent}). {budgetMonthPercent} of the month has elapsed.",
+        "c": "{budgetName} — {budgetMonthPercent} of the month has elapsed. Budget: {budgetTotal}. Net spending: {budgetSpent} ({budgetUsedPercent})."
+      },
+      "investmentsTopMoverUp": {
+        "b": "{moverSymbol} was the top mover in your portfolio on {moverSession}: up {moverPercent}, adding {moverValueChange} to your position.",
+        "c": "On {moverSession}, your top mover was {moverSymbol}, up {moverPercent}, a gain of {moverValueChange} on your position."
+      },
+      "investmentsTopMoverDown": {
+        "b": "{moverSymbol} was the top mover in your portfolio on {moverSession}: down {moverPercent}, taking {moverValueChange} off your position.",
+        "c": "On {moverSession}, your top mover was {moverSymbol}, down {moverPercent}, a loss of {moverValueChange} on your position."
+      },
+      "activityAnniversary": {
+        "b": "Your first transaction in Monize was on {anniversaryFirstDate}, and this week marks {anniversaryYears} since.",
+        "c": "It is {anniversaryYears} this week since you recorded your first transaction in Monize, on {anniversaryFirstDate}."
+      },
+      "activityAccountAnniversary": {
+        "b": "Your {anniversaryAccountName} account first appears in Monize on {anniversaryAccountSince}, and this week it turns {anniversaryAccountYears}.",
+        "c": "This week your {anniversaryAccountName} account reaches {anniversaryAccountYears} in Monize, counting from its first transaction on {anniversaryAccountSince}."
+      },
+      "netWorthMilestone": {
+        "b": "Your net worth passed {milestoneAmount} in {milestoneMonth}.",
+        "c": "{milestoneMonth} is when your net worth went past {milestoneAmount}."
+      },
+      "activityTransactionMilestone": {
+        "b": "Transaction number {transactionMilestone} landed in your registers within the last 30 days.",
+        "c": "In the last 30 days, your transaction count reached number {transactionMilestone}."
+      },
+      "warrantiesExpiresSoon": {
+        "b": "On {expiringWarrantyDate}, in {expiringWarrantyDays}, your {expiringWarrantyName} warranty runs out.",
+        "c": "Your {expiringWarrantyName} warranty ends on {expiringWarrantyDate}, which is {expiringWarrantyDays} away."
+      },
+      "spendingYearAgoMonth": {
+        "b": "In {yearAgoMonth} a year ago, you spent {yearAgoSpent}, with {yearAgoTopCategoryName} the largest share.",
+        "c": "{yearAgoTopCategoryName} took the most of the {yearAgoSpent} you spent a year ago, in {yearAgoMonth}."
+      },
+      "netWorthYearAgoUp": {
+        "b": "Your net worth is {yearAgoNetWorthChange} higher than the {yearAgoNetWorth} it was a year ago, in {yearAgoNetWorthMonth}.",
+        "c": "Up {yearAgoNetWorthChange} in a year: from {yearAgoNetWorth} in {yearAgoNetWorthMonth} to where it stands now."
+      },
+      "netWorthYearAgoDown": {
+        "b": "Your net worth is {yearAgoNetWorthChange} lower than the {yearAgoNetWorth} it was a year ago, in {yearAgoNetWorthMonth}.",
+        "c": "Down {yearAgoNetWorthChange} in a year: from {yearAgoNetWorth} in {yearAgoNetWorthMonth} to where it stands now."
+      },
+      "spendingTopCategoryWindow": {
+        "b": "{window, select, d30 {Over the last 30 days} d90 {Over the last 90 days} ytd {So far this year} m12 {Over the last twelve months} all {Since your records began} other {Over this period}}, your top spending category was {topCategoryName}: {topCategoryAmount}, or {topCategoryPercent} of your spending.",
+        "c": "{topCategoryName} took the most of your spending {window, select, d30 {over the last 30 days} d90 {over the last 90 days} ytd {so far this year} m12 {over the last twelve months} all {since your records began} other {over this period}}: {topCategoryAmount}, or {topCategoryPercent} of it."
+      },
+      "spendingTopPayeeWindow": {
+        "b": "{window, select, d30 {Over the last 30 days} d90 {Over the last 90 days} ytd {So far this year} m12 {Over the last twelve months} all {Since your records began} other {Over this period}}, {topPayeeName} got more of your money than any other payee: {topPayeeAmount}.",
+        "c": "You spent the most with {topPayeeName} {window, select, d30 {over the last 30 days} d90 {over the last 90 days} ytd {so far this year} m12 {over the last twelve months} all {since your records began} other {over this period}}, at {topPayeeAmount}."
+      },
+      "incomeTopSourceWindow": {
+        "b": "{window, select, d30 {Over the last 30 days} d90 {Over the last 90 days} ytd {So far this year} m12 {Over the last twelve months} all {Since your records began} other {Over this period}}, {topSourcePercent} of your income came from {topSourceName}.",
+        "c": "{topSourceName} was the source of {topSourcePercent} of your income {window, select, d30 {over the last 30 days} d90 {over the last 90 days} ytd {so far this year} m12 {over the last twelve months} all {since your records began} other {over this period}}."
+      },
+      "spendingRankedCategory": {
+        "b": "{window, select, d30 {Over the last 30 days} d90 {Over the last 90 days} ytd {So far this year} m12 {Over the last twelve months} all {Since your records began} other {Over this period}}, your number {rankedCategoryRank} spending category was {rankedCategoryName}: {rankedCategoryAmount}, or {rankedCategoryPercent} of the total.",
+        "c": "{rankedCategoryName} ranks number {rankedCategoryRank} among your spending categories {window, select, d30 {over the last 30 days} d90 {over the last 90 days} ytd {so far this year} m12 {over the last twelve months} all {since your records began} other {over this period}}, at {rankedCategoryAmount} ({rankedCategoryPercent} of the total)."
+      },
+      "spendingRankedPayee": {
+        "b": "{window, select, d30 {Over the last 30 days} d90 {Over the last 90 days} ytd {So far this year} m12 {Over the last twelve months} all {Since your records began} other {Over this period}}, you spent {rankedPayeeAmount} with {rankedPayeeName}, number {rankedPayeeRank} among your payees by spending.",
+        "c": "Number {rankedPayeeRank} among the payees you spent the most with {window, select, d30 {over the last 30 days} d90 {over the last 90 days} ytd {so far this year} m12 {over the last twelve months} all {since your records began} other {over this period}} is {rankedPayeeName}, at {rankedPayeeAmount}."
+      },
+      "incomeRankedSource": {
+        "b": "{window, select, d30 {Over the last 30 days} d90 {Over the last 90 days} ytd {So far this year} m12 {Over the last twelve months} all {Since your records began} other {Over this period}}, {rankedSourceName} brought in {rankedSourcePercent} of your income, number {rankedSourceRank} among your sources.",
+        "c": "Among your sources of income {window, select, d30 {over the last 30 days} d90 {over the last 90 days} ytd {so far this year} m12 {over the last twelve months} all {since your records began} other {over this period}}, number {rankedSourceRank} is {rankedSourceName}, at {rankedSourcePercent} of it."
+      },
+      "spendingPayeeInCategoryMonths": {
+        "b": "Your {equivPayeeAmount} with {equivPayeeName} over the last twelve months, in months of your average spending on {equivCategoryName}: about {equivCategoryMonths}.",
+        "c": "Spent with {equivPayeeName} over the last twelve months: {equivPayeeAmount}, or about {equivCategoryMonths} in months of your average {equivCategoryName} spending."
+      },
+      "spendingDailyAverage": {
+        "b": "Your spending over the last twelve months works out to about {dailyAverageSpent} a day.",
+        "c": "About {dailyAverageSpent} a day: that is your average spending over the last twelve months."
+      },
+      "incomeKeptCoversDays": {
+        "b": "Over the last twelve months you kept {keptCoversAmount}, enough to cover about {keptCoversDays} of your spending.",
+        "c": "About {keptCoversDays} of your spending would be covered by the {keptCoversAmount} you kept over the last twelve months."
+      },
+      "investmentsGainInMonthsOfSpending": {
+        "b": "In months of your average spending, the {gainCoversAmount} your investments have gained comes to about {gainCoversMonths}.",
+        "c": "Your investments have gained {gainCoversAmount}. Months of your average spending that covers: about {gainCoversMonths}."
+      }
+    }
+  },
+  "favouriteAccounts": {
+    "title": "Favourite Accounts",
+    "empty": "No favourite accounts yet. Mark accounts as favourites to see them here.",
+    "reorder": "Reorder",
+    "dragToReorder": "Drag accounts to reorder them, or use the arrow buttons.",
+    "done": "Done",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "marketValue": "Market value",
+    "due": "Due: {ordinal}",
+    "dueTooltip": "The day of each month when your credit card payment is due",
+    "settlement": "Settlement: {ordinal}",
+    "settlementTooltip": "The last day of the billing cycle. Transactions posted on or before this day appear on the current statement.",
+    "dueShort": "due {ordinal}",
+    "metaWithDue": "{institution} · {due}",
+    "loadFailed": "Couldn't load your accounts. Reload the dashboard to try again."
+  },
+  "upcomingBills": {
+    "title": "Upcoming Bills & Deposits",
+    "empty": "No overdue or upcoming bills, deposits, or transfers within their reminder windows.",
+    "postTransaction": "Post this transaction",
+    "manual": "Manual",
+    "negativeBalanceWarning": "This transaction will cause the account balance to go below zero",
+    "negativeBalanceLegend": "Takes its account below zero",
+    "moreItems": "+{count} more",
+    "overdue": "Overdue",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "daysUntil": "{count} days",
+    "typeBadge": {
+      "bill": "Bill",
+      "deposit": "Deposit",
+      "transfer": "Transfer",
+      "reminder": "Reminder",
+      "unknown": "Unknown"
+    },
+    "scope": {
+      "dueSoon": "Due soon",
+      "all": "All upcoming"
+    },
+    "viewLabel": "View",
+    "viewList": "List",
+    "viewCalendar": "Calendar",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "emptyAll": "No active bills, deposits, or transfers scheduled.",
+    "estimated": "Estimated",
+    "stripLabel": "The next two weeks, day by day: deposits rise above the line, bills fall below it",
+    "dayEmpty": "No bills or deposits are scheduled for this day.",
+    "metaPayee": "· {payee}",
+    "metaManual": "· paid by hand",
+    "metaWhen": "· {when}",
+    "loadFailed": "Couldn't load your upcoming bills. Reload the dashboard to try again."
+  },
+  "cashFlowForecast": {
+    "title": "Cash Flow Forecast",
+    "period": "Forecast period",
+    "loadFailed": "Couldn't load the transactions already dated after today, so the forecast can't be shown. Reload the dashboard to try again."
+  },
+  "gettingStarted": {
+    "title": "Getting Started",
+    "subtitle": "Set up your account in a few quick steps",
+    "dismiss": "Dismiss",
+    "steps": {
+      "settings": {
+        "title": "Review your settings",
+        "description": "Set your currency, date format, and theme"
+      },
+      "categories": {
+        "title": "Set up categories",
+        "description": "Create categories or import a default set"
+      },
+      "account": {
+        "title": "Add your first account",
+        "description": "Create a bank account to start tracking"
+      },
+      "import": {
+        "title": "Import from QIF",
+        "description": "Import accounts and transactions from QIF files"
+      }
+    }
+  },
+  "budgetStatus": {
+    "title": "Budget Status",
+    "noBudget": "No active budget found. Create a budget to track your spending.",
+    "createBudget": "Create Budget",
+    "viewFullBudget": "View full budget",
+    "daysLeft": "{count} days left",
+    "safeToSpend": "Safe to spend today",
+    "topCategories": "Top Categories",
+    "loadFailed": "Couldn't load your budget status. Reload the dashboard to try again."
+  },
+  "insights": {
+    "title": "Spending Insights",
+    "empty": "No insights available. Visit the Insights page to generate your first analysis.",
+    "goToInsights": "Go to Insights",
+    "activeCount": "{count} active"
+  },
+  "warrantiesExpiring": {
+    "title": "Warranties expiring soon",
+    "empty": "Nothing expires in the next 30 days",
+    "loadFailed": "Couldn't load your expiring warranties. Reload the dashboard to try again."
+  },
+  "topMovers": {
+    "title": "Top Movers",
+    "empty": {
+      "noInvestments": "Add investment accounts to track daily movers.",
+      "noPrices": "No price changes available yet.",
+      "noGainers": "No gainers today.",
+      "noLosers": "No losers today."
+    },
+    "dailyChange": "Daily change",
+    "dailyChangeOn": "Daily change · {date}",
+    "openPriceHistory": "Price history for {symbol}",
+    "refreshPrices": "Refresh prices",
+    "viewPortfolio": "View portfolio",
+    "filter": {
+      "all": "All ({count})",
+      "gainers": "Gainers ({count})",
+      "losers": "Losers ({count})",
+      "label": "Direction"
+    },
+    "metric": {
+      "label": "Show",
+      "price": "Price",
+      "holdings": "Holdings"
+    }
+  },
+  "favouriteSecurities": {
+    "title": "Favourite Securities",
+    "empty": "No favourite securities yet. Visit the <securitiesLink>Securities page</securitiesLink> and star the securities you want to track here.",
+    "noPriceYet": "No price yet",
+    "dailyChange": "Daily change",
+    "dailyChangeOn": "Daily change · {date}",
+    "openPriceHistory": "Price history for {symbol}",
+    "refreshPrices": "Refresh prices"
+  },
+  "netWorth": {
+    "title": "Net Worth",
+    "empty": "No net worth data available yet.",
+    "barStyle": "Bar style",
+    "barStyleNetWorth": "Net worth",
+    "barStyleAccountType": "By account type",
+    "loadFailed": "Couldn't load your net worth history. Reload the dashboard to try again."
+  },
+  "assetsVsLiabilities": {
+    "title": "Assets vs Liabilities",
+    "empty": "No net worth data available yet.",
+    "current": "Current",
+    "netWorthLabel": "Net Worth",
+    "assets": "Assets",
+    "liabilities": "Liabilities",
+    "partialName": "{name} (partial)",
+    "viewCallouts": "Labels",
+    "viewLegend": "Legend"
+  },
+  "expensesPieChart": {
+    "title": "Expenses by Category",
+    "empty": "No expense data for this period.",
+    "total": "Total",
+    "uncategorized": "Uncategorized",
+    "other": "Other",
+    "insideOther": "{count, plural, one {# category in Other} other {# categories in Other}}",
+    "netRefunds": "Net refunds",
+    "topLevelOnly": "Top level categories",
+    "topLevelOnlyHint": "Count subcategories against their parent",
+    "viewCallouts": "Labels",
+    "viewLegend": "Legend",
+    "loadFailed": "Couldn't load your spending by category. Reload the dashboard to try again."
+  },
+  "incomeExpenses": {
+    "title": "Income vs Expenses",
+    "income": "Income",
+    "expenses": "Expenses",
+    "net": "Net",
+    "loadFailed": "Couldn't load your income and expenses. Reload the dashboard to try again."
+  },
+  "customize": {
+    "button": "Customize",
+    "moveEarlier": "Move {name} earlier",
+    "moveLater": "Move {name} later",
+    "atLeastOne": "Select at least one widget to show on the dashboard.",
+    "reset": "Reset to default",
+    "toasts": {
+      "saveFailed": "Failed to save dashboard layout"
+    },
+    "hero": {
+      "title": "Dashboard hero",
+      "description": "The opening figures and chart under the greeting: your net worth, your portfolio, or Auto to alternate between them every minute.",
+      "show": "Show the dashboard hero",
+      "range": "Chart",
+      "set": "Show",
+      "sets": {
+        "auto": "Auto",
+        "netWorth": "Net worth",
+        "portfolio": "Portfolio value"
+      },
+      "metric": "Figure",
+      "metrics": {
+        "simpleReturn": "Simple return",
+        "twr": "TWR",
+        "mwr": "MWR",
+        "cagr": "CAGR"
+      }
+    }
+  },
+  "edit": {
+    "barLabel": "Arrange the dashboard",
+    "addWidget": "Add Widget",
+    "heroSettings": "Hero Settings",
+    "done": "Done",
+    "phoneNote": "Widget sizes apply on wider screens.",
+    "remove": "Remove {name}",
+    "grip": "Move {name}",
+    "gripHint": "Drag to move {name}, or press the arrow keys",
+    "moved": "{name} moved to position {position} of {count}",
+    "removed": "{name} removed",
+    "added": "{name} added",
+    "resized": "{name} is now {size}",
+    "resizedBoth": "{name} is now {width} and {height}",
+    "twoChanges": "{first}. {second}",
+    "placeholder": "Shown on the dashboard once it has something to show.",
+    "addTitle": "Add Widget",
+    "addDescription": "A widget you add goes at the end of the dashboard. Nothing is kept until you choose Done.",
+    "addEmpty": "Every widget is already on your dashboard",
+    "addToSpace": "Add Widget to this space ({width})",
+    "addSlotDescription": "Only the widgets that fit this space are listed, and the one you choose fills it. Nothing is kept until you choose Done.",
+    "addSlotEmpty": "No hidden widget fits this space. Drag a widget here to move it in.",
+    "resize": "Resize {name}",
+    "resizeHint": "Drag to resize {name}, or press the arrow keys",
+    "widthLabel": "Width",
+    "heightLabel": "Height",
+    "presetName": "{short}, {name}",
+    "widthOf": "Width of {name}",
+    "heightOf": "Height of {name}",
+    "widthShort": {
+      "third": "1/3",
+      "half": "1/2",
+      "twoThirds": "2/3",
+      "full": "Full"
+    },
+    "widthName": {
+      "third": "One third width",
+      "half": "Half width",
+      "twoThirds": "Two thirds width",
+      "full": "Full width"
+    },
+    "heightShort": {
+      "auto": "Auto",
+      "compact": "S",
+      "standard": "M",
+      "tall": "L"
+    },
+    "heightName": {
+      "auto": "Automatic height",
+      "compact": "Compact height",
+      "standard": "Standard height",
+      "tall": "Tall height"
+    }
+  },
+  "favouriteReports": {
+    "title": "Favourite Reports",
+    "empty": "No favourite reports yet. Star reports on the Reports page to see them here.",
+    "browseReports": "Browse reports"
+  },
+  "widgets": {
+    "configure": "Configure {name}",
+    "asOf": "as of {date}",
+    "done": "Done",
+    "configSaveFailed": "Couldn't save widget settings. Please try again.",
+    "timeframe": "Timeframe",
+    "accounts": "Accounts",
+    "chartType": "Chart type",
+    "view": "View",
+    "viewCalloutsHint": "Labels need a wider screen. Where they don't fit, the legend is shown.",
+    "displayName": "Display name",
+    "description": "Description",
+    "descriptionPlaceholder": "Add an optional description",
+    "rangeLabels": {
+      "1d": "1D",
+      "1w": "1W",
+      "mtd": "MTD",
+      "1m": "1M",
+      "3m": "3M",
+      "6m": "6M",
+      "1y": "1Y",
+      "2y": "2Y",
+      "5y": "5Y",
+      "10y": "10Y",
+      "ytd": "YTD",
+      "all": "All"
+    }
+  },
+  "portfolioValue": {
+    "title": "Portfolio Value over Time",
+    "empty": "No investment history to show yet.",
+    "refresh": "Refresh current value",
+    "investmentResult": "Investment result",
+    "periodBreakdownInvestedTooltip": "The securities moved {valueChange} in value over this window. Of that, {netInvested} was paid in, net of sales, and they paid out {income} in dividends and interest. A distribution reinvested in shares counts in both. The figure above is what the investments themselves earned, with uninvested cash left out.",
+    "notAvailable": "N/A"
+  },
+  "spendingByPayee": {
+    "title": "Spending by Payee",
+    "empty": "No spending in this period.",
+    "totalLabel": "Total"
+  },
+  "monthlySpendingTrend": {
+    "title": "Monthly Spending Trend",
+    "empty": "No data for this period.",
+    "expenses": "Expenses",
+    "income": "Income"
+  },
+  "incomeBySource": {
+    "title": "Income by Source",
+    "empty": "No income in this period.",
+    "totalLabel": "Total income"
+  },
+  "creditUtilizationAccounts": {
+    "title": "Credit Utilization by Account",
+    "empty": "No credit accounts with a limit set.",
+    "utilization": "Utilization",
+    "used": "Used",
+    "noRate": "unavailable (no {currency} rate)"
+  },
+  "creditUtilizationTotal": {
+    "title": "Total Credit Utilization",
+    "empty": "No credit accounts with a limit set.",
+    "used": "Used",
+    "available": "Available"
+  },
+  "sectorWeightings": {
+    "title": "Sector Allocation",
+    "empty": "No sector data available.",
+    "direct": "Direct",
+    "etf": "ETF"
+  },
+  "securityTypeAllocation": {
+    "title": "Security Type Allocation",
+    "empty": "No holdings to show.",
+    "types": {
+      "STOCK": "Stocks",
+      "ETF": "ETFs",
+      "MUTUAL_FUND": "Mutual Funds",
+      "BOND": "Bonds",
+      "CASH": "Cash"
+    },
+    "viewType": "Security type",
+    "viewAssetClass": "Asset class",
+    "otherAssetClasses": "Other",
+    "emptyAssetClass": "No asset class breakdown available yet."
+  },
+  "geographicAllocation": {
+    "title": "Geographic Allocation",
+    "empty": "No holdings to show.",
+    "viewRegion": "Region",
+    "viewExchange": "Exchange",
+    "viewCountry": "Country",
+    "listingBasisNote": "Grouped by where each holding is listed. Switch to Country to see inside funds."
+  },
+  "recurringExpenses": {
+    "title": "Top Recurring Expenses",
+    "empty": "No recurring expenses found.",
+    "minOccurrences": "Minimum occurrences",
+    "minOccurrencesOption": "{count} or more",
+    "occurrences": "{count} occurrences",
+    "monthlyEstimate": "Monthly estimate",
+    "viewCallouts": "Labels",
+    "viewLegend": "Legend"
+  },
+  "weekendVsWeekday": {
+    "title": "Weekend vs Weekday Spending",
+    "empty": "No spending in this period.",
+    "weekendLabel": "Weekend",
+    "weekdayLabel": "Weekday",
+    "viewOverview": "Overview",
+    "viewByDay": "By day"
+  },
+  "cashFlowSankey": {
+    "title": "Cash Flow Sankey",
+    "empty": "No income, spending or transfers in this period.",
+    "depth": "Detail",
+    "depthCategories": "Categories",
+    "depthSubcategories": "Subcategories",
+    "viewDiagram": "Diagram",
+    "viewTable": "Table"
+  },
+  "accountsLoadFailed": "Couldn't load your accounts, so this widget can't be shown. Reload the dashboard to try again."
+}

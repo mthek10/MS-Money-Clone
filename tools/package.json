@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "7zip-bin": "^5.2.0",
+    "resedit": "^3.1.1"
+  }
+}
